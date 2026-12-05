@@ -266,3 +266,29 @@ export async function adjustInventory(
   });
   return plain(item.toObject());
 }
+
+export async function renewAgreement(agreementNumber: string) {
+  const agreement = await Agreement.findOne({ agreementNumber });
+  if (!agreement) throw new Error("Agreement not found.");
+  if (!["Renewal due", "Expired"].includes(agreement.status)) {
+    throw new Error("Only an expired or renewal-due agreement can be renewed.");
+  }
+  const renewalStart = new Date();
+  const renewalEnd = new Date(renewalStart);
+  renewalEnd.setFullYear(renewalEnd.getFullYear() + 1);
+  agreement.status = "Active";
+  agreement.startDate = renewalStart;
+  agreement.renewalDate = renewalEnd;
+  agreement.visitsCompleted = 0;
+  await agreement.save();
+  await Activity.create({
+    eventKey: randomUUID(),
+    kind: "agreement",
+    title: "Agreement renewal simulated",
+    detail: `${agreement.agreementNumber} · ${agreement.customerName} renewed for one year.`,
+    actor: "Demo administrator",
+    relatedNumber: agreement.agreementNumber,
+    occurredAt: renewalStart,
+  });
+  return plain(agreement.toObject());
+}
