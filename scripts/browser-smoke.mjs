@@ -87,7 +87,10 @@ await evaluate(`(() => {
   button?.click();
   return Boolean(document.querySelector('[role="dialog"]'));
 })()`);
-await waitFor(async () => Boolean(await evaluate("document.querySelector('[role=\"dialog\"] form')")), "new job form");
+await waitFor(
+  async () => await evaluate("Boolean(document.querySelector('[role=\"dialog\"] form'))"),
+  "new job form",
+);
 await evaluate(`(() => {
   const form = document.querySelector('[role="dialog"] form');
   const setValue = (element, value) => {
