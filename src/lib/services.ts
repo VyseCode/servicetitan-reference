@@ -115,7 +115,13 @@ export async function createJob(input: {
 
   const lastNumber = Number(latest?.jobNumber.match(/\d+$/)?.[0] ?? "10493");
   const jobNumber = `ST-${String(lastNumber + 1).padStart(5, "0")}`;
-  const property = customer.properties.find((row) => row.isPrimary) ?? customer.properties[0];
+  const properties = customer.properties as Array<{
+    label: string;
+    street: string;
+    city: string;
+    isPrimary: boolean;
+  }>;
+  const property = properties.find((row) => row.isPrimary) ?? properties[0];
   if (!property) throw new Error("Customer does not have a service property.");
 
   const created = await Job.create({

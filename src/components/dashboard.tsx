@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useApiData } from "@/lib/client";
 import type { OverviewData } from "@/lib/types";
-import { Avatar, CardHeading, EmptyState, LoadingState, PageHeader, relativeTime, StatCard, StatusPill } from "@/components/ui";
+import { Avatar, CardHeading, EmptyState, PageHeader, relativeTime, StatCard, StatusPill } from "@/components/ui";
 
 const shortTime = (value: string) =>
   new Intl.DateTimeFormat("en-US", { hour: "numeric", minute: "2-digit" }).format(new Date(value));

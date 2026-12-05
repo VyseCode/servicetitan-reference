@@ -8,12 +8,14 @@ export function useApiData<T>(path: string) {
   const [error, setError] = useState("");
   const [version, setVersion] = useState(0);
 
-  const reload = useCallback(() => setVersion((value) => value + 1), []);
+  const reload = useCallback(() => {
+    setLoading(true);
+    setError("");
+    setVersion((value) => value + 1);
+  }, []);
 
   useEffect(() => {
     const controller = new AbortController();
-    setLoading(true);
-    setError("");
     fetch(path, { cache: "no-store", signal: controller.signal })
       .then(async (response) => {
         if (!response.ok) throw new Error("Unable to load records.");

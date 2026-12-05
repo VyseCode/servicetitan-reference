@@ -5,7 +5,7 @@ export const customers = [
   {
     customerCode: "CUS-2401",
     name: "Morgan Reed",
-    phone: "(555) 010-2401",
+    phone: "(480) 555-0101",
     email: "morgan.reed@example.test",
     segment: "Residential",
     properties: [{ label: "Primary home", street: "1280 Cedar Way", city: "Mesa", state: "AZ", postalCode: "85201", kind: "Residential", isPrimary: true }],
@@ -16,7 +16,7 @@ export const customers = [
   {
     customerCode: "CUS-2402",
     name: "Northstar Coffee Co.",
-    phone: "(555) 010-2402",
+    phone: "(480) 555-0102",
     email: "facilities@northstar.example.test",
     segment: "Commercial",
     properties: [{ label: "Riverview cafe", street: "42 Market Square", city: "Tempe", state: "AZ", postalCode: "85281", kind: "Commercial", isPrimary: true }],
@@ -27,7 +27,7 @@ export const customers = [
   {
     customerCode: "CUS-2403",
     name: "Jordan Ellis",
-    phone: "(555) 010-2403",
+    phone: "(480) 555-0103",
     email: "jordan.ellis@example.test",
     segment: "Residential",
     properties: [{ label: "Home", street: "906 Juniper Ridge", city: "Chandler", state: "AZ", postalCode: "85224", kind: "Residential", isPrimary: true }],
@@ -38,7 +38,7 @@ export const customers = [
   {
     customerCode: "CUS-2404",
     name: "Willow Park Offices",
-    phone: "(555) 010-2404",
+    phone: "(480) 555-0104",
     email: "ops@willowpark.example.test",
     segment: "Commercial",
     properties: [{ label: "Building A", street: "77 Willow Park Drive", city: "Gilbert", state: "AZ", postalCode: "85233", kind: "Commercial", isPrimary: true }],
@@ -49,7 +49,7 @@ export const customers = [
   {
     customerCode: "CUS-2405",
     name: "Casey Park",
-    phone: "(555) 010-2405",
+    phone: "(480) 555-0105",
     email: "casey.park@example.test",
     segment: "Residential",
     properties: [{ label: "Primary home", street: "2150 Saguaro Lane", city: "Phoenix", state: "AZ", postalCode: "85018", kind: "Residential", isPrimary: true }],
@@ -60,7 +60,7 @@ export const customers = [
   {
     customerCode: "CUS-2406",
     name: "Copperline Market",
-    phone: "(555) 010-2406",
+    phone: "(480) 555-0106",
     email: "service@copperline.example.test",
     segment: "Commercial",
     properties: [{ label: "Store 01", street: "3100 Copper Avenue", city: "Scottsdale", state: "AZ", postalCode: "85251", kind: "Commercial", isPrimary: true }],
@@ -71,7 +71,7 @@ export const customers = [
   {
     customerCode: "CUS-2407",
     name: "Taylor Brooks",
-    phone: "(555) 010-2407",
+    phone: "(480) 555-0107",
     email: "taylor.brooks@example.test",
     segment: "Residential",
     properties: [{ label: "Residence", street: "501 Palo Verde Court", city: "Mesa", state: "AZ", postalCode: "85203", kind: "Residential", isPrimary: true }],
@@ -82,7 +82,7 @@ export const customers = [
   {
     customerCode: "CUS-2408",
     name: "Brightpath Learning",
-    phone: "(555) 010-2408",
+    phone: "(480) 555-0108",
     email: "office@brightpath.example.test",
     segment: "Commercial",
     properties: [{ label: "Learning center", street: "18 Cactus Bloom Road", city: "Tempe", state: "AZ", postalCode: "85282", kind: "Commercial", isPrimary: true }],
@@ -93,12 +93,12 @@ export const customers = [
 ];
 
 export const technicians = [
-  { technicianCode: "TECH-101", name: "Avery Quinn", initials: "AQ", role: "Senior HVAC technician", team: "East Valley", status: "On job", color: "#5b8def", skills: ["Heat pumps", "Diagnostics"], phone: "(555) 010-3101", utilization: 82 },
-  { technicianCode: "TECH-102", name: "Riley Chen", initials: "RC", role: "HVAC technician", team: "East Valley", status: "Available", color: "#8b72cf", skills: ["Cooling", "Maintenance"], phone: "(555) 010-3102", utilization: 68 },
-  { technicianCode: "TECH-103", name: "Sam Rivera", initials: "SR", role: "Plumbing technician", team: "Central", status: "On job", color: "#36a58a", skills: ["Plumbing", "Water heaters"], phone: "(555) 010-3103", utilization: 76 },
-  { technicianCode: "TECH-104", name: "Jamie Patel", initials: "JP", role: "HVAC technician", team: "Central", status: "Available", color: "#e89a45", skills: ["Airflow", "Controls"], phone: "(555) 010-3104", utilization: 61 },
-  { technicianCode: "TECH-105", name: "Drew Morgan", initials: "DM", role: "Electrical technician", team: "North Scottsdale", status: "Off duty", color: "#dc7380", skills: ["Electrical", "Safety"], phone: "(555) 010-3105", utilization: 54 },
-  { technicianCode: "TECH-106", name: "Alex Monroe", initials: "AM", role: "Service technician", team: "East Valley", status: "Available", color: "#4b9fc2", skills: ["Diagnostics", "Install"], phone: "(555) 010-3106", utilization: 73 },
+  { technicianCode: "TECH-101", name: "Avery Quinn", initials: "AQ", role: "Senior HVAC technician", team: "East Valley", status: "On job", color: "#5b8def", skills: ["Heat pumps", "Diagnostics"], phone: "(602) 555-0111", utilization: 82 },
+  { technicianCode: "TECH-102", name: "Riley Chen", initials: "RC", role: "HVAC technician", team: "East Valley", status: "Available", color: "#8b72cf", skills: ["Cooling", "Maintenance"], phone: "(602) 555-0112", utilization: 68 },
+  { technicianCode: "TECH-103", name: "Sam Rivera", initials: "SR", role: "Plumbing technician", team: "Central", status: "On job", color: "#36a58a", skills: ["Plumbing", "Water heaters"], phone: "(602) 555-0113", utilization: 76 },
+  { technicianCode: "TECH-104", name: "Jamie Patel", initials: "JP", role: "HVAC technician", team: "Central", status: "Available", color: "#e89a45", skills: ["Airflow", "Controls"], phone: "(602) 555-0114", utilization: 61 },
+  { technicianCode: "TECH-105", name: "Drew Morgan", initials: "DM", role: "Electrical technician", team: "North Scottsdale", status: "Off duty", color: "#dc7380", skills: ["Electrical", "Safety"], phone: "(602) 555-0115", utilization: 54 },
+  { technicianCode: "TECH-106", name: "Alex Monroe", initials: "AM", role: "Service technician", team: "East Valley", status: "Available", color: "#4b9fc2", skills: ["Diagnostics", "Install"], phone: "(602) 555-0116", utilization: 73 },
 ];
 
 export const jobs = [

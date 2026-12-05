@@ -9,10 +9,14 @@ export function apiError(error: unknown) {
     );
   }
   const message = error instanceof Error ? error.message : "Request could not be completed.";
-  const status = /not found/i.test(message)
-    ? 404
-    : /cannot |negative|already/i.test(message)
-      ? 409
-      : 400;
-  return NextResponse.json({ error: message }, { status });
+  if (/not found/i.test(message)) {
+    return NextResponse.json({ error: message }, { status: 404 });
+  }
+  if (/cannot |negative|already/i.test(message)) {
+    return NextResponse.json({ error: message }, { status: 409 });
+  }
+  if (error instanceof Error && /customer does not have a service property/i.test(message)) {
+    return NextResponse.json({ error: message }, { status: 422 });
+  }
+  return NextResponse.json({ error: "Request could not be completed." }, { status: 500 });
 }
